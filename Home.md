@@ -7,7 +7,7 @@ This documentation covers setup, architecture, quality goals, and maintenance gu
 
 Check out documentation:
 
-- [Introduction and Goals](https://example.com): Requirements, stakeholders, quality goals of the system.  
+- [Introduction and Goals](https://github.com/Evalyo/evalyo/wiki/01.-Introduction-and-Goals): Requirements, stakeholders, quality goals of the system.  
 - [Constraints](https://example.com): Technical and organizational constraints, conventions.  
 - [Context and Scope](https://example.com): Business and technical context, external interfaces.  
 - [Solution Strategy](https://example.com): Core design ideas and architectural approaches.  
