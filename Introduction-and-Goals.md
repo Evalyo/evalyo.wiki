@@ -54,7 +54,7 @@ Priority | Quality Goal | Scenario
 ## Stakeholders
 Role | Description | Goal / Intention
 -- | -- | --
-Contest Participant | High school or university student submitting solutions during contests | Wants fast and fair judging, real-time feedback, and accurate standings.
+Contest Participant | Student submitting solutions during contests | Wants fast and fair judging, real-time feedback, and accurate standings.
 Problem Setter | Creates and uploads problems, statements, and test cases | Wants tools to manage problem data easily and ensure problems are judged correctly.
 Contest Admin | Organizes tournaments and manages users, problems, and system configuration | Wants reliable contest control, scheduling, and monitoring features.
 System Operator | Maintains servers, sandboxes, and infrastructure | Wants stability, scalability, and clear monitoring to avoid failures during contests.
