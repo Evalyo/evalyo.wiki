@@ -1,4 +1,3 @@
-# Introduction and Goals
 Evalyo supports competitive programming by compiling and judging code submissions against test data, managing contests and problem sets, and publishing results and standings.
 
 ## Requirements Overview
